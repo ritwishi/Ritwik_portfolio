@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ritwik Shivankar - Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-color-scheme="dark">
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="#home">Ritwik Shivankar</a>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#experience" class="nav-link">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <div class="social-links">
+          <a
+            href="https://github.com/ritwishi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/ritwik-shivankar/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              Hi, I'm <span class="highlight">Ritwik Shivankar</span>
+            </h1>
+            <h2 class="hero-subtitle">Full-Stack Developer</h2>
+            <p class="hero-description">
+              Passionate about creating innovative web applications with modern
+              technologies. Transforming ideas into scalable, user-friendly
+              digital solutions.
+            </p>
+            <div class="hero-location">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Hyderabad, India</span>
+            </div>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn--primary">View My Work</a>
+              <a href="#contact" class="btn btn--outline">Get In Touch</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="assets/profile.jpg"
+              alt="Ritwik Shivankar profile photo"
+              class="profile-img"
+              loading="eager"
+            />
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <div class="scroll-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Get to know me better</p>
+        </div>
+        <div class="about-content">
+          <div class="about-image">
+            <img
+              src="assets/profile.jpg"
+              alt="Ritwik Shivankar portrait"
+              class="profile-img about"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-text">
+            <p>
+              I'm a passionate full-stack developer with a unique background in
+              Mechanical Engineering who successfully transitioned into software
+              development. My journey from engineering to coding has given me a
+              strong foundation in problem-solving and analytical thinking.
+            </p>
+            <p>
+              I specialize in building scalable web applications using modern
+              technologies like React.js, Node.js, and Express.js. My commitment
+              to writing clean, efficient code and creating user-centered
+              solutions drives every project I work on.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new technologies,
+              solving algorithmic challenges, or contributing to open-source
+              projects. I believe in continuous learning and staying updated
+              with the latest industry trends.
+            </p>
+            <div class="achievements">
+              <div class="achievement">
+                <i class="fas fa-code"></i>
+                <span>300+ Problems Solved on GeeksForGeeks</span>
+              </div>
+              <div class="achievement">
+                <i class="fas fa-certificate"></i>
+                <span>Full-Stack Development Certified</span>
+              </div>
+              <div class="achievement">
+                <i class="fas fa-trophy"></i>
+                <span>Dean's List Academic Excellence</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Technologies</h2>
+          <p class="section-subtitle">Technologies I work with</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="category-title">
+              <i class="fas fa-code"></i>
+              Frontend
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">HTML5</div>
+              <div class="skill-item">CSS3</div>
+              <div class="skill-item">Bootstrap</div>
+              <div class="skill-item">JavaScript</div>
+              <div class="skill-item">React.js</div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">
+              <i class="fas fa-server"></i>
+              Backend
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">Node.js</div>
+              <div class="skill-item">Express.js</div>
+              <div class="skill-item">Python</div>
+              <div class="skill-item">REST APIs</div>
+              <div class="skill-item">JWT Token</div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">
+              <i class="fas fa-database"></i>
+              Database
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">SQLite</div>
+              <div class="skill-item">Local Storage</div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">
+              <i class="fas fa-tools"></i>
+              Tools & Others
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">Git</div>
+              <div class="skill-item">GitHub</div>
+              <div class="skill-item">API Testing</div>
+              <div class="skill-item">Socket.IO</div>
+              <div class="skill-item">jQuery</div>
+              <div class="skill-item">Data Structures</div>
+              <div class="skill-item">OOPs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Some of my recent work</p>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-header">
+              <h3 class="project-title">NxtTrendz</h3>
+              <div class="project-links">
+                <a
+                  href="https://nxttrendzrit10.ccbp.tech"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  title="View Live Demo"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-description">
+              E-commerce clone application similar to Amazon and Flipkart with
+              comprehensive shopping features
+            </p>
+            <div class="login-credentials">
+              <div class="credentials-header">
+                <i class="fas fa-key"></i>
+                <span>Demo Access</span>
+              </div>
+              <div class="credentials-info">
+                <div class="credential-item">
+                  <strong>Username:</strong> rahul
+                </div>
+                <div class="credential-item">
+                  <strong>Password:</strong> rahul@2021
+                </div>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Bootstrap</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">JWT Token</span>
+            </div>
+            <div class="project-features">
+              <div class="feature">✓ User authentication</div>
+              <div class="feature">✓ Product listings with filters</div>
+              <div class="feature">✓ Search functionality</div>
+              <div class="feature">✓ Shopping cart</div>
+              <div class="feature">✓ Protected routes</div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-header">
+              <h3 class="project-title">Jobby App</h3>
+              <div class="project-links">
+                <a
+                  href="https://jobbyapprit10.ccbp.tech"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  title="View Live Demo"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-description">
+              Job search platform where users can browse, search, and filter job
+              listings
+            </p>
+            <div class="login-credentials">
+              <div class="credentials-header">
+                <i class="fas fa-key"></i>
+                <span>Demo Access</span>
+              </div>
+              <div class="credentials-info">
+                <div class="credential-item">
+                  <strong>Username:</strong> rahul
+                </div>
+                <div class="credential-item">
+                  <strong>Password:</strong> rahul@2021
+                </div>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Bootstrap</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">JWT Token</span>
+            </div>
+            <div class="project-features">
+              <div class="feature">✓ User authentication</div>
+              <div class="feature">✓ Job search and filters</div>
+              <div class="feature">✓ Salary range filters</div>
+              <div class="feature">✓ Employment type filters</div>
+              <div class="feature">✓ Protected routes</div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-header">
+              <h3 class="project-title">NxtWatch</h3>
+              <div class="project-links">
+                <a
+                  href="https://nxtwatchrit10.ccbp.tech"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  title="View Live Demo"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-description">
+              YouTube alternative with video browsing, categorization, and
+              personalization features
+            </p>
+            <div class="login-credentials">
+              <div class="credentials-header">
+                <i class="fas fa-key"></i>
+                <span>Demo Access</span>
+              </div>
+              <div class="credentials-info">
+                <div class="credential-item">
+                  <strong>Username:</strong> rahul
+                </div>
+                <div class="credential-item">
+                  <strong>Password:</strong> rahul@2021
+                </div>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Bootstrap</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">Local Storage</span>
+            </div>
+            <div class="project-features">
+              <div class="feature">✓ Video categories (Trending, Gaming)</div>
+              <div class="feature">✓ Search functionality</div>
+              <div class="feature">✓ Saved videos</div>
+              <div class="feature">✓ Dark/Light theme</div>
+              <div class="feature">✓ User authentication</div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-header">
+              <h3 class="project-title">JustTalk</h3>
+              <div class="project-links">
+                <a
+                  href="https://justtalk-izz3.onrender.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  title="View Live Demo"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-description">
+              Real-time chat application enabling seamless communication between
+              users
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">Socket.IO</span>
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <div class="project-features">
+              <div class="feature">✓ Real-time messaging</div>
+              <div class="feature">✓ WebSocket communication</div>
+              <div class="feature">✓ RESTful APIs</div>
+              <div class="feature">✓ Multiple user support</div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-header">
+              <h3 class="project-title">Keeper App</h3>
+              <div class="project-links">
+                <span
+                  class="project-link project-link--disabled"
+                  title="Demo not available"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                </span>
+              </div>
+            </div>
+            <p class="project-description">
+              Note-taking application for creating, updating, and managing
+              personal notes
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-features">
+              <div class="feature">✓ Create and edit notes</div>
+              <div class="feature">✓ Delete notes</div>
+              <div class="feature">✓ State management</div>
+              <div class="feature">✓ Responsive design</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Experience & Education</h2>
+          <p class="section-subtitle">My journey and qualifications</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">
+                Industry Ready Certification in Full-stack Development
+              </h3>
+              <p class="timeline-subtitle">NxtWave Disruptive Technologies</p>
+              <p class="timeline-date">Apr 2024 - Ongoing</p>
+              <p class="timeline-description">
+                Comprehensive full-stack development program covering modern web
+                technologies, data structures, algorithms, and real-world
+                project development.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">B.Tech in Mechanical Engineering</h3>
+              <p class="timeline-subtitle">
+                Haldia Institute of Technology, West Bengal
+              </p>
+              <p class="timeline-date">2018 - 2022</p>
+              <p class="timeline-description">
+                Graduated with 8.51/10 CGPA. Achieved Dean's List recognition
+                for academic excellence and demonstrated strong analytical
+                problem-solving skills through mechanical engineering projects.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Intermediate (MPC)</h3>
+              <p class="timeline-subtitle">
+                Rajkamal Saraswati Vidya Mandir, Dhanbad
+              </p>
+              <p class="timeline-date">2015 - 2017</p>
+              <p class="timeline-description">
+                Completed Intermediate with Mathematics, Physics, and Chemistry
+                with 74% aggregate.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Secondary School Certificate</h3>
+              <p class="timeline-subtitle">DAV Public School, Barora</p>
+              <p class="timeline-date">2014 - 2015</p>
+              <p class="timeline-description">
+                Completed Class X with 8.0 CGPA, building a strong foundation in
+                core subjects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Let's work together</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:ritwik2468@gmail.com">ritwik2468@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+918340781474">+91-8340781474</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <span>Hyderabad, India</span>
+              </div>
+            </div>
+            <div class="contact-social">
+              <a
+                href="https://github.com/ritwishi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/ritwik-shivankar/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-control"
+                placeholder="Your Name"
+                required
+              />
+              <div class="error-message" id="name-error"></div>
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                placeholder="Your Email"
+                required
+              />
+              <div class="error-message" id="email-error"></div>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                class="form-control"
+                rows="5"
+                placeholder="Your Message"
+                required
+              ></textarea>
+              <div class="error-message" id="message-error"></div>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full-width">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>&copy; 2025 Ritwik Shivankar. All rights reserved.</p>
+          <div class="footer-social">
+            <a
+              href="https://github.com/ritwishi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ritwik-shivankar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
